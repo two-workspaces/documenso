@@ -1,4 +1,4 @@
-FROM documenso/documenso:v2.22.0
+FROM documenso/documenso:v2.23.1
 # Railway volumes mount root-owned; the certificate lives on one.
 USER root
 COPY --chmod=755 railway-entrypoint.sh /usr/local/bin/railway-entrypoint.sh
